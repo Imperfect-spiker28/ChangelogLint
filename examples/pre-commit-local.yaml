@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: changeloglint
+        name: ChangelogLint
+        entry: pytest -q
+        language: system
+        pass_filenames: false
